@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="/dist/style.css" rel="stylesheet">
+</head>
+
+<body>
+    <!-- wrapper -->
+    <div class=" w-[100vw] h-[100vh] flex flex-col justify-center items-center bg-blue-800 gap-10 ">
+        <div class=" text-amber-50 font-medium text-[20px] ">Increment and Decrement</div>
+
+        <div class=" bg-white flex flex-row text-[25px] text-amber-50 rounded-sm gap-9 p-2 px-5 m-2">
+
+            <!-- negative button -->
+            <button onclick="decrement()" class=" text-black border-r-2 pr-5 ">
+                <i class="fa-solid fa-minus"></i>
+            </button>
+
+            <div id="counter" class=" text-black font-bold">
+                0
+            </div>
+
+            <!-- positive button -->
+            <button onclick="increment()" class=" text-black border-l-2 pl-5 ">
+                <i class="fa-solid fa-plus"></i>
+            </button>
+        </div>
+
+    </div>
+
+
+    <script src="index.js"></script>
+    <script src="https://kit.fontawesome.com/bdc6f0c28f.js" crossorigin="anonymous"></script>
+</body>
+
+</html>
